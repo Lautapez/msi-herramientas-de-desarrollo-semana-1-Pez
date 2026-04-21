@@ -1,2 +1,2 @@
 # Lautaro Pez
-## Sobre Mí
+## Habilidades Técnicas
